@@ -1,12 +1,9 @@
-<<<<<<< HEAD
-Welcome to the tfg-jmsaenz wiki!
-=======
 # 02-10-2026
 Creado el repositorio. A seguir investigando:
 
 * SNMP
     * ¿Que versión se debería usar de SNMP?
-    * ~~¿Cual es la estructura mínima para un escenario SNMP?~~<span style="color:red">Respondido el día 06-10-2026</span>
+    * ¿Cual es la estructura mínima para un escenario SNMP? <span style="color:red">Respondido el día 06-10-2026</span>
 * InfluxDB
 * Chart.js
 
@@ -21,8 +18,3 @@ Preguntas sobre el escenario:
 # 15-10-2026
 
 Repositorio copiado en Robotics
-
-# 15-10-2026
-
-Repositorio copiado en Robotics
->>>>>>> bc50e0c (Repositorio copiado)
