@@ -1,4 +1,5 @@
 # 02-10-2026
+
 Creado el repositorio. A seguir investigando:
 
 * SNMP
@@ -18,3 +19,14 @@ Preguntas sobre el escenario:
 # 15-10-2026
 
 Repositorio copiado en Robotics
+
+# 30-10-2026
+
+Para el diseño del sistema de monitorización, se me ocurrieron dos aproximaciones:
+
+  * Desde la interfaz, ejecuta el escenario y hace la monitorización a la vez. (Puede ser complicada).
+  * La interfaz está ubicada en la máquina "manager", y se accede a ella (como si se tratase de una interfaz de un router).
+
+# 12-11-2026
+
+De momento no hay una version de kathara para Debian 13, por lo que la máquina Vagrant será la unica posibilidad para desarrollar.
