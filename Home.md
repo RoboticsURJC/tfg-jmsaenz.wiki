@@ -30,3 +30,17 @@ Para el diseño del sistema de monitorización, se me ocurrieron dos aproximacio
 # 12-11-2026
 
 De momento no hay una version de kathara para Debian 13, por lo que la máquina Vagrant será la unica posibilidad para desarrollar.
+
+# 17-11-2026
+
+Plantilla basica para interfaz de arranque de escenarios.
+
+# 18-11-2026
+
+Cambio a versión 5.3.9 de Bootstrap. La versión del último commit (6.0.0) es una versión alpha.
+
+Plantilla basica de display SNMP.
+
+# 15-12-2026
+
+Directorios separados para escenario netgui y kathara.
